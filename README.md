@@ -8,7 +8,7 @@
 
 > Our SPF 100 sunscreen is just $9.99 a bottle and blocks every single UV ray, so you can finally enjoy a sunny beach day, vampire — no more bursting into flames before lunch.
 
-One sentence, 170 characters. A deadpan pitch selling SPF 100 sunscreen to a vampire: real product, real price, real reason — and the laugh lands in the last few words.
+One sentence, 173 characters. A deadpan pitch selling SPF 100 sunscreen to a vampire: real product, real price, real reason — and the laugh lands in the last few words.
 
 ## How it works
 

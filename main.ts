@@ -7,5 +7,9 @@ if (sentence.length < 1 || sentence.length > 199) {
   throw new Error(`sentence must be 1-199 characters, got ${sentence.length}`);
 }
 
+if (sentence.includes("\n") || sentence.trim() !== sentence) {
+  throw new Error("sentence must be a single line with no surrounding whitespace");
+}
+
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", sentence + "\n", "utf8");
